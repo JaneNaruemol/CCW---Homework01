@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<ul>
+    <p> 
+         <a href="./index.html"> Home </a>
+         |<a href="./Education.html"> Education </a>
+        | <a href="./Work.html"> Work Experience </a>
+        | Contact Me 
+    </p>
+    <hr> 
+</ul>
+<body>
+    <h1> Contact Me</h1>
+    <fieldset width: 50%> 
+        <form action="https://jkorpela.fi/cgi-bin/echo.cgi" method="post">
+            <p> Enter your info...</p>
+            
+            <label for=" Your Name "> Your Name </label><br>
+            <input type="text" id= "Name"> <br>
+            <br>
+            <label for="Your Email "> Your Email </label><br> 
+            <input type="text" id=" Email"> <br>
+            <br>
+            <label for=" Gender"> Gender </label> <br><br>
+            <select name="Gender" id="Gender">
+            <option value="" selected disabled> Select..</option>
+            <option value="1"> Female </option>
+            <option value="2"> Male </option>
+            <option value="3"> Other </option>
+
+        </select><br> <br> 
+        <label for=" Your Message"> Your Message </label> <br>
+        <textarea name="note" rows="5" cols="50"></textarea><br><br>
+        <br>
+        <button> Send </button>
+        <input type="reset" value="Clear form">
+        </form>
+    </fieldset>
+    
+
+
+    
+    
+</body>
+</html>
